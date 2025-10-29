@@ -1,0 +1,71 @@
+# ============================================
+# CodeIgniter 4 Project Git Ignore
+# ============================================
+
+# Composer dependencies
+/vendor/
+# Jika pakai composer.phar
+/composer.phar
+
+# Environment configuration
+.env
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+*.bak
+*.swp
+*.tmp
+*.log
+.idea/
+.vscode/
+*.sublime-workspace
+*.sublime-project
+
+# Cache files
+/writable/cache/*
+!/writable/cache/index.html
+
+# Logs
+/writable/logs/*
+!/writable/logs/index.html
+
+# Sessions
+/writable/session/*
+!/writable/session/index.html
+
+# Uploads
+/writable/uploads/*
+!/writable/uploads/index.html
+
+# Debug toolbar
+writable/debugbar/*
+!writable/debugbar/index.html
+
+# PHPUnit
+phpunit.xml
+/build/
+tests/_output/
+tests/_support/_generated/
+
+# Coverage
+coverage/
+.phpunit.result.cache
+
+# Node / Frontend (jika nanti ada build frontend)
+node_modules/
+npm-debug.log
+yarn-debug.log
+yarn-error.log
+
+# Backup files
+*.orig
+*.rej
+
+# Mac-specific files
+.AppleDouble
+.LSOverride
+Icon
+._*
+.Spotlight-V100
+.Trashes
